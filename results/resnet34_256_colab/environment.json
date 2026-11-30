@@ -1,0 +1,6 @@
+{
+  "device": "cuda",
+  "hardware": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.16"
+}

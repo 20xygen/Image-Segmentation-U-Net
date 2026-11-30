@@ -1,0 +1,8 @@
+{
+  "images": 1406,
+  "image_size": 352,
+  "threshold": 0.4,
+  "mode": "fused",
+  "flip": true,
+  "mean_iou": 0.84546819656058
+}

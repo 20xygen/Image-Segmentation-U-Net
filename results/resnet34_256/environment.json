@@ -1,0 +1,6 @@
+{
+  "device": "cuda",
+  "hardware": "GeForce GTX 1650 Ti",
+  "torch": "2.7.1+cu118",
+  "python": "3.13.17"
+}

@@ -1,0 +1,210 @@
+{
+  "images": 1406,
+  "epoch": 11,
+  "thresholds_at_288": [
+    {
+      "threshold": 0.35,
+      "single_iou": 0.841797742812247,
+      "flip_iou": 0.8433783137470443
+    },
+    {
+      "threshold": 0.4,
+      "single_iou": 0.8415829644850893,
+      "flip_iou": 0.8431139746555658
+    },
+    {
+      "threshold": 0.45,
+      "single_iou": 0.8411780020242651,
+      "flip_iou": 0.8426268862738875
+    },
+    {
+      "threshold": 0.5,
+      "single_iou": 0.8405716023445612,
+      "flip_iou": 0.8419771879934932
+    },
+    {
+      "threshold": 0.55,
+      "single_iou": 0.8397480570406121,
+      "flip_iou": 0.8410544487500624
+    },
+    {
+      "threshold": 0.6,
+      "single_iou": 0.8386833801004531,
+      "flip_iou": 0.8398672011995609
+    },
+    {
+      "threshold": 0.65,
+      "single_iou": 0.8372989642484152,
+      "flip_iou": 0.8383408689063144
+    }
+  ],
+  "flip_resolution_scan": [
+    {
+      "image_size": 288,
+      "images": 1406,
+      "mean_iou": 0.8433783376646398,
+      "threshold_scan": [
+        {
+          "threshold": 0.2,
+          "mean_iou": 0.8422885005531469
+        },
+        {
+          "threshold": 0.25,
+          "mean_iou": 0.8430644786134202
+        },
+        {
+          "threshold": 0.3,
+          "mean_iou": 0.8433803680643134
+        },
+        {
+          "threshold": 0.35,
+          "mean_iou": 0.8433783376646398
+        },
+        {
+          "threshold": 0.4,
+          "mean_iou": 0.8431139547307137
+        },
+        {
+          "threshold": 0.45,
+          "mean_iou": 0.8426268862738874
+        },
+        {
+          "threshold": 0.5,
+          "mean_iou": 0.8419771879934943
+        }
+      ]
+    },
+    {
+      "image_size": 320,
+      "images": 1406,
+      "mean_iou": 0.8443310924345395,
+      "threshold_scan": [
+        {
+          "threshold": 0.2,
+          "mean_iou": 0.8426852399286637
+        },
+        {
+          "threshold": 0.25,
+          "mean_iou": 0.8435820262369292
+        },
+        {
+          "threshold": 0.3,
+          "mean_iou": 0.8441315349825075
+        },
+        {
+          "threshold": 0.35,
+          "mean_iou": 0.8443310924345395
+        },
+        {
+          "threshold": 0.4,
+          "mean_iou": 0.8443248593995223
+        },
+        {
+          "threshold": 0.45,
+          "mean_iou": 0.8441523554165096
+        },
+        {
+          "threshold": 0.5,
+          "mean_iou": 0.843780133595957
+        }
+      ]
+    },
+    {
+      "image_size": 352,
+      "images": 1406,
+      "mean_iou": 0.8453257394942896,
+      "threshold_scan": [
+        {
+          "threshold": 0.2,
+          "mean_iou": 0.8433244650662549
+        },
+        {
+          "threshold": 0.25,
+          "mean_iou": 0.8443537842585752
+        },
+        {
+          "threshold": 0.3,
+          "mean_iou": 0.8449716713636964
+        },
+        {
+          "threshold": 0.35,
+          "mean_iou": 0.8453257394942896
+        },
+        {
+          "threshold": 0.4,
+          "mean_iou": 0.84546819656058
+        },
+        {
+          "threshold": 0.45,
+          "mean_iou": 0.8454615034142259
+        },
+        {
+          "threshold": 0.5,
+          "mean_iou": 0.8452943414719796
+        }
+      ]
+    },
+    {
+      "image_size": 384,
+      "images": 1406,
+      "mean_iou": 0.8451209138485741,
+      "threshold_scan": [
+        {
+          "threshold": 0.3,
+          "mean_iou": 0.8444555415465157
+        },
+        {
+          "threshold": 0.35,
+          "mean_iou": 0.844893009819499
+        },
+        {
+          "threshold": 0.4,
+          "mean_iou": 0.8451209138485741
+        },
+        {
+          "threshold": 0.45,
+          "mean_iou": 0.8451792032774889
+        },
+        {
+          "threshold": 0.5,
+          "mean_iou": 0.8451071985938484
+        },
+        {
+          "threshold": 0.55,
+          "mean_iou": 0.844887653578313
+        }
+      ]
+    },
+    {
+      "image_size": 416,
+      "images": 1406,
+      "mean_iou": 0.8444682915195658,
+      "threshold_scan": [
+        {
+          "threshold": 0.3,
+          "mean_iou": 0.8436063275452326
+        },
+        {
+          "threshold": 0.35,
+          "mean_iou": 0.8441297861140401
+        },
+        {
+          "threshold": 0.4,
+          "mean_iou": 0.8444682915195658
+        },
+        {
+          "threshold": 0.45,
+          "mean_iou": 0.8446573665635533
+        },
+        {
+          "threshold": 0.5,
+          "mean_iou": 0.8446825608517919
+        },
+        {
+          "threshold": 0.55,
+          "mean_iou": 0.8446092682752291
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "device": "cpu",
+  "hardware": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "torch": "2.7.1+cpu",
+  "python": "3.13.17"
+}

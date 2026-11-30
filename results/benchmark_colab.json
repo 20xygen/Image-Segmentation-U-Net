@@ -1,0 +1,37 @@
+{
+  "device": "cuda",
+  "hardware": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "experiment": "efficientnet_b3_288",
+  "epoch": 11,
+  "images": 1406,
+  "batch_size": 8,
+  "threads": 8,
+  "warmup": 12,
+  "repeats": 3,
+  "threshold": 0.5,
+  "flip": false,
+  "modes": {
+    "eager": {
+      "mean_iou": 0.8405716576923669,
+      "ms_per_image": 4.6963640903254635,
+      "passes_seconds": [
+        6.5241525399978855,
+        6.603087910997601,
+        6.73155530099848
+      ]
+    },
+    "amp": {
+      "mean_iou": 0.8405761250231969,
+      "ms_per_image": 3.128818151491701,
+      "passes_seconds": [
+        6.003498874000343,
+        4.3991183209973315,
+        4.252966102998016
+      ]
+    }
+  },
+  "speedup_pct": 33.37786229272377,
+  "speedup_factor": 1.501002571238094,
+  "iou_loss": -4.46733083003803e-06
+}

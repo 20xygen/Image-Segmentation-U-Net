@@ -1,0 +1,26 @@
+name: resnet34_256_colab
+seed: 42
+encoder: resnet34
+pretrained: true
+decoder_channels: [128, 64, 32, 24]
+image_size: 256
+batch_size: 12
+epochs: 12
+encoder_lr: 0.0002
+decoder_lr: 0.0008
+weight_decay: 0.0001
+warmup_epochs: 0
+min_lr_ratio: 0.1
+dice_weight: 0.6
+threshold: 0.5
+augment:
+  horizontal_flip: 0.5
+  zoom_probability: 0.35
+  zoom_range: [0.8, 1.0]
+  color_jitter: 0.12
+amp: true
+channels_last: true
+cudnn_benchmark: false
+workers: 4
+threads: 4
+log_every: 100
